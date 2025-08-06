@@ -1,0 +1,2 @@
+# PHP.1
+ALL PHP PRATICE
